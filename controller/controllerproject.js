@@ -12,7 +12,9 @@ const getProductById = (req, res) => {
 
 // POST /productsA
 const addProduct = (req, res) => {
-  res.send("Adding a new product");
+ // res.send("Adding a new product");
+    console.log(req.body);
+    res.json({value: req.body.productName});
 };
 
 module.exports = {
