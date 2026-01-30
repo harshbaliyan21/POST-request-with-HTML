@@ -3,7 +3,7 @@ const app = express();
 app.use(express.json());
 
 
-app.use('/product', require('./routes/routesproject'));
+app.use('/api/product', require('./routes/routesproject'));
 
 app.get('/', (req, res) => {
 	res.send('Hello World!');
